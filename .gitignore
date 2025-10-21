@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyTorch models (large files)
+*.pt
+*.pth
+model.pt
+
+# Logs and outputs
+*.out
+*.err
+train_job_*.out
+train_job_*.err
+
+# Generated text files
+generated_*.txt
+
+# Conda installer
+Miniconda3-latest-Linux-x86_64.sh
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
